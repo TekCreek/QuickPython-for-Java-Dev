@@ -1,0 +1,25 @@
+[project]
+name = "python-tutorial"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "TekCreek", email = "55848762+TekCreek@users.noreply.github.comm" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.5.5",
+    "pandas>=3.1.2",
+]
+
+[project.scripts]
+python-tutorial = "python_tutorial:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+]
